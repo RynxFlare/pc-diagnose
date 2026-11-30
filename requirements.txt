@@ -1,0 +1,2 @@
+psutil>=5.9
+wmi>=1.5.1 ; sys_platform == "win32"
