@@ -117,7 +117,7 @@ def check_temperature():
                     return [("ok", f"Температура {celsius:.0f}°C — норма")]
             except Exception:
                 pass
-        return [("ok", "Датчики температуры недоступны")]
+        return [("ok", "Температура: пропущено (нет датчиков)")]
 
     out = []
     for name, entries in temps.items():
