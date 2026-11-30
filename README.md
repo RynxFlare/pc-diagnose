@@ -15,3 +15,7 @@
 ## Установка
 
 pip install -r requirements.txt
+
+## Лицензия
+
+MIT — см. [LICENSE](LICENSE).
