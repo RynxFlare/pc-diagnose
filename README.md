@@ -32,7 +32,10 @@ pip install -r requirements.txt
 python diagnose.py
 ```
 
-Если python не найден: *py diagnose.py*
+Если python не найден: 
+```bash
+py diagnose.py
+```
 
 или
 ```bash
