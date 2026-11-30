@@ -13,8 +13,9 @@
 - Батарею и её износ (Windows, ноутбуки)
 
 ## Установка
-
+```bash
 pip install -r requirements.txt
+```
 
 ## Запуск
 
@@ -22,15 +23,21 @@ pip install -r requirements.txt
 
 Открой папку со скриптом в проводнике.
 
+
 В адресной строке проводника напиши cmd и Enter — откроется терминал в этой папке.
 
-Напиши: python diagnose.py
 
-Если python не найден: py diagnose.py
+Напиши: 
+```bash 
+python diagnose.py
+```
+
+Если python не найден: *py diagnose.py*
 
 или
-
+```bash
 python3 diagnose.py
+```
 
 Увидишь отчёт, скрипт завершится сам.
 
@@ -38,17 +45,20 @@ python3 diagnose.py
 
 Создай рядом файл run.bat:
 
+```bash
 @echo off
 python diagnose.py
 pause
+```
 
 Двойной клик по run.bat — откроется консоль, покажет отчёт, pause не даст закрыться, пока не нажмёшь клавишу.
 
 Если python не в PATH — пропиши полный путь:
-
+```bash
 @echo off
 "C:\Users\ТвоёИмя\AppData\Local\Programs\Python\Python312\python.exe" diagnose.py
 pause
+```
 
 Способ 3 — по расписанию (Планировщик задач)
 
