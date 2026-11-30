@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+report_*.txt
+*.db
+.venv/
+venv/
+.env
