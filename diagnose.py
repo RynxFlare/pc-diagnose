@@ -279,8 +279,6 @@ def run_all():
 
 def print_report(results):
     print(f"\n{C.BOLD}=== ДИАГНОСТИКА ПК — {datetime.datetime.now():%d.%m.%Y %H:%M} ==={C.RESET}")
-    print(f"{C.CYAN}Хост: {socket.gethostname()} | "
-          f"OS: {platform.system()} {platform.release()}{C.RESET}\n")
 
     stats = {"crit": 0, "warn": 0, "ok": 0}
     for name, items in results:
